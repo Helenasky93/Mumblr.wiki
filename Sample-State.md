@@ -54,7 +54,7 @@
         username: "olbaid",
       },
     },
-    replies: {
+    comments: {
       1: {
         id: 1,
         body: "can relate",
@@ -72,7 +72,18 @@
         body: "I would die for that pupper",
         post_id: 20,
         user_id: 9,
-      },
+      }
+   },
+    postLikes: {
+      1: {
+        user_id: 3,
+        post_id: 5
+      }
+      2: {
+        user_id: 10,
+        post_id: 6
+      }
+   }
     },
     
   ui: {
