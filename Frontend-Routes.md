@@ -15,9 +15,9 @@
 ## * /posts/:postId/delete
   * post delete form
 
-* /users/:userId 
+## * /users/:userId 
   * user show page
-* /users/:userId/edit
+## * /users/:userId/edit
   * user edit form
   
   
