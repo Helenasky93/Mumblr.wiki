@@ -19,6 +19,7 @@
 * `GET /api/posts` returns data for all posts.
 * `GET /api/posts/:post_id` returns data for one post.
 * `POST /api/posts` creates a new post.
+* `PATCH /api/posts/:post_id` edit a post.
 * `DELETE /api/posts/:post_id` deletes post.
 
 ## **`comments`**
