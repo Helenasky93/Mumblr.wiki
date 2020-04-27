@@ -14,9 +14,8 @@
 ## 5. Comments
 * a user can leave a comment on a post.
 * a post can have many comments.
-## 6. main Feed/Search bar
+## 6. main Feed/dashboard
 * a user's follower's posts will appear on the feed ordered by date created.
-* they can look for posts by keywords or look up other people's blogs.
 ## 7. Production README
 
 
