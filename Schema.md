@@ -22,15 +22,13 @@ tables: users, posts, likes, comments, blogs.
 | ------------- |:-------------:| -----:|
 | id             | integer       | not null, primary key |
 | author_id       | string        |   not null, indexed, unique, foreign_key |
-| blog_id       | string        |   not null, indexed, foreign_key |
-| type         | string        |    not null |
+| media_url         | string        |     |
 |title | string        |    not null |
 | body  | string        |    not null |
 | created_at     | datetime      |    not null |
 | updated_at     | datetime      |    not null |
 
 * author_id references: users
-* blog_id references: blogs
 * index on author_id, unique: true
 * index on blog_id
 
