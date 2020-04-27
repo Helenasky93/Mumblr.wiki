@@ -1,5 +1,5 @@
 
-### Welcome to Yummblr!
+### Welcome to Mumblr! the outlet for your daily mumbles.
 
 * [Frontend Routes](https://github.com/Helenasky93/HelenasTumblr/wiki/Frontend-Routes)
 * [Backend routes](https://github.com/Helenasky93/HelenasTumblr/wiki/Backend-routes) 
