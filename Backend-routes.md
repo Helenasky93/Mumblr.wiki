@@ -5,7 +5,10 @@
 
 ## API Endpoints
 
-##
+## **`sessions`**
+* `POST /api/session` creates a new session.
+* `DELETE /api/session` deletes the session.
+
 ## **`users`**
 * `GET /api/users` returns data for all users.
 * `GET /api/users/:user_id` returns data for one user, including all their posts.
@@ -17,6 +20,21 @@
 * `GET /api/posts/:post_id` returns data for one post.
 * `POST /api/posts` creates a new post.
 * `DELETE /api/posts/:post_id` deletes post.
+
+## **`comments`**
+* `GET /api/:post_id/comments` returns data for all comments.
+* `POST /api/:post_id/comments` creates a comment.
+* `DELETE /api/:post_id/comments/:comment_id` deletes comment.
+
+## **`likes`**
+* `POST /api/:post_id/likes` like a post.
+* `DELETE /api/:post_id/likes` unlike a post.
+* `GET /api/:post_id/likes` returns the like count of a post.
+
+
+
+
+
 
 
 
