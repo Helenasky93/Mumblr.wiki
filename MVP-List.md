@@ -8,10 +8,9 @@
 ## 3. Posts of different types, personal blog.
 * a user can make posts of different types(audio, video, text, image).
 * the posts will appear in their blog.
-## 4. Likes/follows/reblogs
+## 4. Likes/follows
 * a user can like many posts and one post can receive many likes.
 * a user can follow many people and can be followed by many people.
-* a post can be reblogged by many people.
 ## 5. Comments
 * a user can leave a comment on a post.
 * a post can have many comments.
